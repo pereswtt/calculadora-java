@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Documentacao da Calculadora</title>
+    <style>
+        body {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 0 20px;
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #222;
+        }
+        code, pre {
+            background: #f3f3f3;
+        }
+        code {
+            padding: 2px 5px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Calculadora Java</h1>
+    <p>Projeto que demonstra a implementacao de operacoes matematicas basicas em Java.</p>
+
+    <h2>Classe Calculadora</h2>
+    <ul>
+        <li><code>somar(double, double)</code></li>
+        <li><code>subtrair(double, double)</code></li>
+        <li><code>multiplicar(double, double)</code></li>
+        <li><code>dividir(double, double)</code></li>
+    </ul>
+
+    <h2>Regras</h2>
+    <p>A divisao por zero gera uma <code>ArithmeticException</code> com uma mensagem explicativa.</p>
+
+    <h2>Execucao</h2>
+    <pre>javac -d out src/calculadora/*.java
+java -cp out calculadora.Principal</pre>
+
+    <h2>Testes</h2>
+    <pre>javac -d out src/calculadora/*.java
+java -cp out calculadora.TesteCalculadora</pre>
+</body>
+</html>
